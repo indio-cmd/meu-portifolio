@@ -2,36 +2,36 @@
 
 
 # Kauã Oclesiano Alcântara da Mota Macêdo
-- Sobre mim
+# Sobre mim
  
-Sou estudante do 2º ano do Ensino Médio na Escola Germano Timm, com foco em desenvolvimento na área de Tecnologia da Informação. Atualmente, busco aprimorar meus conhecimentos em programação e desenvolvimento web, com o objetivo de construir uma carreira sólida na área de tecnologia.
+- Sou estudante do 2º ano do Ensino Médio na Escola Germano Timm, com foco em desenvolvimento na área de Tecnologia da Informação. Atualmente, busco aprimorar meus conhecimentos em programação e desenvolvimento web, com o objetivo de construir uma carreira sólida na área de tecnologia.
 
-- Formação Acadêmica
+# Formação Acadêmica
 
-Ensino Médio (2º grau) – Escola Germano Timm (em andamento)
+- Ensino Médio (2º grau) – Escola Germano Timm (em andamento)
 
-Curso de Informática para Internet – Senac (em andamento)
+- Curso de Informática para Internet – Senac (em andamento)
 
-Curso Programador Completo – Instituto Mix (em andamento)
+- Curso Programador Completo – Instituto Mix (em andamento)
 
-- Objetivo Profissional
+# Objetivo Profissional
 
-Desenvolver habilidades em programação web, com foco em JavaScript, CSS e HTML, buscando evolução constante e oportunidades para aplicar meus conhecimentos na prática.
+- Desenvolver habilidades em programação web, com foco em JavaScript, CSS e HTML, buscando evolução constante e oportunidades para aplicar meus conhecimentos na prática.
 
-- Conhecimentos Técnicos
+# Conhecimentos Técnicos
 
-HTML (nível básico)
+- HTML (nível básico)
 
-CSS (nível básico)
+- CSS (nível básico)
 
-JAVASCRIPT (não tem conhecimento)
+- JAVASCRIPT (não tem conhecimento)
 
-- Ferramentas
+# Ferramentas
 
-GitHub
+- GitHub
 
-Visual Studio Code (VS Code)
+- Visual Studio Code (VS Code)
 
-- Contato
+# Contato
 
 Email: oclesianok@gmail.com
